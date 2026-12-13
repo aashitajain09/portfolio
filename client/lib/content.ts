@@ -19,6 +19,9 @@ export type Highlight = {
   role: string;
   icon: "plane" | "sparkles" | "trending";
   accent: Accent;
+  /* Personal photo for the card, e.g. "/highlights/southwest.jpg" (put files in public/highlights/). */
+  image?: string;
+  imageAlt: string;
   summary: string;
   points: string[];
   cta?: { label: string; href: string };
@@ -31,6 +34,8 @@ export const highlights: Highlight[] = [
     role: "Technology Intern",
     icon: "plane",
     accent: "dusty",
+    image: undefined, // TODO: "/highlights/southwest.jpg"
+    imageAlt: "Aashita at Southwest Airlines",
     summary: "Interned on a technology team at Southwest Airlines.", // TODO
     points: [
       "TODO: what you built or shipped",
@@ -44,6 +49,8 @@ export const highlights: Highlight[] = [
     role: "Manager",
     icon: "sparkles",
     accent: "coral",
+    image: undefined, // TODO: "/highlights/laksh.jpg"
+    imageAlt: "Aashita with UTD Laksh",
     summary: "Manager of UTD Laksh, keeping the team organized from practice to stage.", // TODO
     points: [
       "TODO: what managing the team involves",
@@ -56,13 +63,15 @@ export const highlights: Highlight[] = [
     role: "Featured project",
     icon: "trending",
     accent: "mustard",
+    image: undefined, // TODO: "/highlights/girl-math-stocks.jpg"
+    imageAlt: "Girl Math Stocks project",
     summary:
       "A full-stack web app that spotlights women-owned companies and teaches stock investing concepts.",
     points: [
       "React and Next.js front end",
       "Node.js / Express and Spring Boot services",
     ],
-    cta: { label: "See the project", href: "/projects#girl-math-stocks" },
+    cta: { label: "See the project", href: "#girl-math-stocks" },
   },
 ];
 

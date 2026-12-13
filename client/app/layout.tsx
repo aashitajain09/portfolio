@@ -9,7 +9,7 @@ const caveat = Caveat({ variable: "--font-caveat", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Aashita Jain",
-  description: "Full-stack developer, CS @ UTD, and UTD Laksh manager.",
+  description: "Full-stack developer, CS @ UTD, and UTD Laksh Manager.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
