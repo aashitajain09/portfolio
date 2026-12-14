@@ -33,6 +33,14 @@
   --font-hand: var(--font-caveat), cursive;
 }
 
+/* hide the scrollbar on the swipeable card row */
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
 html {
   scroll-behavior: smooth;
 }

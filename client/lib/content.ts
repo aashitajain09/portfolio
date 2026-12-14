@@ -34,7 +34,7 @@ export const highlights: Highlight[] = [
     role: "Technology Intern",
     icon: "plane",
     accent: "dusty",
-    image: undefined, // TODO: "/highlights/southwest.jpg"
+    image: "/highlights/southwest.jpg",
     imageAlt: "Aashita at Southwest Airlines",
     summary: "Interned on a technology team at Southwest Airlines.", // TODO
     points: [
@@ -44,26 +44,12 @@ export const highlights: Highlight[] = [
     ],
   },
   {
-    id: "laksh",
-    title: "UTD Laksh",
-    role: "Manager",
-    icon: "sparkles",
-    accent: "coral",
-    image: undefined, // TODO: "/highlights/laksh.jpg"
-    imageAlt: "Aashita with UTD Laksh",
-    summary: "Manager of UTD Laksh, keeping the team organized from practice to stage.", // TODO
-    points: [
-      "TODO: what managing the team involves",
-      "TODO: a competition or performance highlight",
-    ],
-  },
-  {
     id: "girl-math-stocks",
     title: "Girl Math Stocks",
     role: "Featured project",
     icon: "trending",
     accent: "mustard",
-    image: undefined, // TODO: "/highlights/girl-math-stocks.jpg"
+    image: "/highlights/girl-math-stocks.svg",
     imageAlt: "Girl Math Stocks project",
     summary:
       "A full-stack web app that spotlights women-owned companies and teaches stock investing concepts.",
@@ -72,6 +58,20 @@ export const highlights: Highlight[] = [
       "Node.js / Express and Spring Boot services",
     ],
     cta: { label: "See the project", href: "#girl-math-stocks" },
+  },
+  {
+    id: "laksh",
+    title: "UTD Laksh",
+    role: "Manager",
+    icon: "sparkles",
+    accent: "coral",
+    image: "/highlights/laksh.jpg",
+    imageAlt: "Aashita with UTD Laksh",
+    summary: "Manager of UTD Laksh, keeping the team organized from practice to stage.", // TODO
+    points: [
+      "TODO: what managing the team involves",
+      "TODO: a competition or performance highlight",
+    ],
   },
 ];
 

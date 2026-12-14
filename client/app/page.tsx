@@ -14,21 +14,19 @@ export default function Home() {
           <div className="absolute right-1/4 bottom-0 h-56 w-56 rounded-full bg-coral-soft/70 blur-2xl" />
         </div>
 
-        <div className="mx-auto max-w-6xl px-4 pt-16 pb-12 sm:px-6 sm:pt-24 lg:pt-28">
+        <div className="mx-auto grid max-w-6xl items-center gap-y-10 px-4 pt-16 pb-16 sm:px-6 sm:pt-24 lg:grid-cols-[1fr_1.05fr] lg:gap-x-10 lg:pt-16 lg:pb-24">
+         <div>
           <p className="font-hand text-3xl text-coral-deep sm:text-4xl">Hi! I&apos;m</p>
           <h1
             id="home-title"
-            className="mt-1 font-display text-[clamp(3.5rem,13vw,9.5rem)] leading-[0.88] font-extrabold tracking-tight"
+            className="mt-1 font-display text-[clamp(3.5rem,13vw,9.5rem)] leading-[0.88] font-extrabold tracking-tight lg:text-[6.75rem]"
           >
-            Aashita <span className="text-sage-deep">Jain</span>
-            <span className="text-mustard">.</span>
+            Aashita <span className="text-sage-deep lg:block">Jain<span className="text-mustard">.</span></span>
           </h1>
           <p className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-lg text-ink-soft sm:text-xl">
             <span>full-stack developer</span>
             <span aria-hidden="true" className="text-coral">•</span>
             <span>cs @ utd</span>
-            <span aria-hidden="true" className="text-dusty">•</span>
-            <span>UTD Laksh Manager</span>
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
@@ -46,10 +44,8 @@ export default function Home() {
               About me
             </a>
           </div>
-        </div>
+         </div>
 
-        <div className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
-          <h2 className="mb-4 font-hand text-2xl text-ink-soft">a few highlights ↓</h2>
           <HighlightCards />
         </div>
       </section>
