@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t">
+  <title id="t">Girl Math Stocks: a shopping bag showing a rising stock chart, with coins and a +24% tag</title>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#e2b04f" opacity="0.28"/>
+    </pattern>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7f9e80" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7f9e80" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="panel"><rect x="302" y="262" width="196" height="168" rx="14"/></clipPath>
+  </defs>
+
+  <!-- background -->
+  <rect width="800" height="600" fill="#f8eccd"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+  <circle cx="400" cy="330" r="230" fill="#fbf6ec"/>
+  <circle cx="180" cy="150" r="70" fill="#dfe9da"/>
+  <circle cx="650" cy="470" r="60" fill="#f8ded3"/>
+
+  <!-- shadow -->
+  <ellipse cx="410" cy="492" rx="200" ry="16" fill="#2d2b27" opacity="0.08"/>
+
+  <!-- shopping bag -->
+  <path d="M340 214c0-46 28-74 60-74s60 28 60 74" fill="none" stroke="#b4583d" stroke-width="14" stroke-linecap="round"/>
+  <rect x="272" y="204" width="256" height="282" rx="26" fill="#dc8466"/>
+  <rect x="272" y="204" width="256" height="34" rx="17" fill="#b4583d" opacity="0.25"/>
+  <circle cx="340" cy="222" r="7" fill="#b4583d"/>
+  <circle cx="460" cy="222" r="7" fill="#b4583d"/>
+
+  <!-- chart panel on the bag -->
+  <rect x="302" y="262" width="196" height="168" rx="14" fill="#fffdf8"/>
+  <g clip-path="url(#panel)">
+    <g stroke="#e9e1d2" stroke-width="2">
+      <line x1="302" y1="304" x2="498" y2="304"/>
+      <line x1="302" y1="346" x2="498" y2="346"/>
+      <line x1="302" y1="388" x2="498" y2="388"/>
+    </g>
+    <!-- candles -->
+    <g stroke-width="2.5">
+      <line x1="330" y1="372" x2="330" y2="412" stroke="#dc8466"/><rect x="323" y="380" width="14" height="24" rx="3" fill="#dc8466"/>
+      <line x1="364" y1="352" x2="364" y2="398" stroke="#7f9db9"/><rect x="357" y="362" width="14" height="28" rx="3" fill="#7f9db9"/>
+      <line x1="398" y1="358" x2="398" y2="392" stroke="#dc8466"/><rect x="391" y="364" width="14" height="20" rx="3" fill="#dc8466"/>
+      <line x1="432" y1="318" x2="432" y2="370" stroke="#7f9db9"/><rect x="425" y="328" width="14" height="32" rx="3" fill="#7f9db9"/>
+      <line x1="466" y1="290" x2="466" y2="344" stroke="#7f9db9"/><rect x="459" y="300" width="14" height="34" rx="3" fill="#7f9db9"/>
+    </g>
+    <path d="M302 400 L336 384 L370 366 L404 374 L438 334 L472 304 L498 288 L498 430 L302 430 Z" fill="url(#area)"/>
+    <path d="M302 400 L336 384 L370 366 L404 374 L438 334 L472 304 L498 288" fill="none" stroke="#4e6b52" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="438" cy="334" r="6" fill="#fffdf8" stroke="#4e6b52" stroke-width="4"/>
+  </g>
+
+  <!-- arrow shooting out of the chart -->
+  <path d="M472 304 L556 236" stroke="#4e6b52" stroke-width="7" stroke-linecap="round"/>
+  <path d="M532 230 L562 230 L560 260" fill="none" stroke="#4e6b52" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- little heart on the bag -->
+  <path transform="translate(0 10) scale(0.85) translate(70.6 80)" d="M400 468c-14-10-24-18-24-29 0-7 5-12 12-12 5 0 9 3 12 7 3-4 7-7 12-7 7 0 12 5 12 12 0 11-10 19-24 29z" fill="#fffdf8"/>
+
+  <!-- coin stack -->
+  <g>
+    <ellipse cx="610" cy="470" rx="50" ry="15" fill="#9a7120"/>
+    <rect x="560" y="440" width="100" height="30" fill="#9a7120"/>
+    <ellipse cx="610" cy="440" rx="50" ry="15" fill="#e2b04f"/>
+    <ellipse cx="610" cy="430" rx="50" ry="15" fill="#9a7120"/>
+    <rect x="560" y="404" width="100" height="26" fill="#9a7120"/>
+    <ellipse cx="610" cy="404" rx="50" ry="15" fill="#e2b04f"/>
+    <ellipse cx="610" cy="394" rx="50" ry="15" fill="#9a7120"/>
+    <rect x="560" y="368" width="100" height="26" fill="#9a7120"/>
+    <ellipse cx="610" cy="368" rx="50" ry="15" fill="#e2b04f"/>
+    <ellipse cx="610" cy="368" rx="34" ry="9" fill="none" stroke="#9a7120" stroke-width="3" opacity="0.6"/>
+  </g>
+  <!-- single upright coin -->
+  <circle cx="680" cy="318" r="34" fill="#e2b04f" stroke="#9a7120" stroke-width="6"/>
+  <text x="680" y="331" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#9a7120">$</text>
+
+  <!-- price tag -->
+  <g transform="rotate(-12 170 360)">
+    <path d="M110 330 h96 l26 30 -26 30 h-96 a14 14 0 0 1 -14 -14 v-32 a14 14 0 0 1 14 -14z" fill="#7f9db9"/>
+    <circle cx="214" cy="360" r="6" fill="#f8eccd"/>
+    <text x="160" y="372" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#fffdf8">+24%</text>
+  </g>
+  <path d="M232 318 C 250 290, 262 266, 280 250" fill="none" stroke="#4c6a87" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+
+  <!-- sparkles -->
+  <g fill="#dc8466">
+    <path d="M600 150 q4 22 22 26 q-18 4 -22 26 q-4 -22 -22 -26 q18 -4 22 -26z"/>
+  </g>
+  <g fill="#7f9db9">
+    <path d="M232 470 q3 15 15 18 q-12 3 -15 18 q-3 -15 -15 -18 q12 -3 15 -18z"/>
+  </g>
+  <g fill="#e2b04f">
+    <path d="M660 236 q2 10 10 12 q-8 2 -10 12 q-2 -10 -10 -12 q8 -2 10 -12z"/>
+    <path d="M150 230 q2 10 10 12 q-8 2 -10 12 q-2 -10 -10 -12 q8 -2 10 -12z"/>
+  </g>
+</svg>
