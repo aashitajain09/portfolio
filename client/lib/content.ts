@@ -23,7 +23,7 @@ export type Highlight = {
   image?: string;
   imageAlt: string;
   summary: string;
-  points: string[];
+  points?: string[];
   cta?: { label: string; href: string };
 };
 
@@ -36,12 +36,8 @@ export const highlights: Highlight[] = [
     accent: "dusty",
     image: "/highlights/southwest.jpg",
     imageAlt: "Aashita at Southwest Airlines",
-    summary: "Interned on a technology team at Southwest Airlines.", // TODO
-    points: [
-      "TODO: what you built or shipped",
-      "TODO: the tools and stack you used",
-      "TODO: an outcome you're proud of",
-    ],
+    summary:
+      "I spent my summer in Dallas helping ensure smooth, reliable travel experiences for millions of Southwest passengers. Beyond the technical work, I gained invaluable mentorship from airline leadership while growing in a fast-paced, people-first culture.",
   },
   {
     id: "girl-math-stocks",

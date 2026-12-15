@@ -156,14 +156,16 @@ export default function HighlightCards() {
             </div>
             <div className="space-y-4 p-6">
               <p className="text-ink-soft">{active.summary}</p>
-              <ul className="space-y-2">
-                {active.points.map((p) => (
-                  <li key={p} className="flex gap-2">
-                    <span className={`mt-2 h-1.5 w-1.5 shrink-0 rounded-full ${a.solid}`} />
-                    <span>{p}</span>
-                  </li>
-                ))}
-              </ul>
+              {active.points && active.points.length > 0 && (
+                <ul className="space-y-2">
+                  {active.points.map((p) => (
+                    <li key={p} className="flex gap-2">
+                      <span className={`mt-2 h-1.5 w-1.5 shrink-0 rounded-full ${a.solid}`} />
+                      <span>{p}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
               {active.cta && (
                 <a
                   href={active.cta.href}
